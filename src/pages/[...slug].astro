@@ -4,12 +4,20 @@ import Hero from '../components/sections/Hero.astro';
 import Feature from '../components/sections/Feature.astro';
 import { prepr } from '../lib/prepr';
 import { GetPageBySlugDocument } from '../gql/graphql';
-import { getPreprHeaders } from '@preprio/toolkit/astro';
+import { getPreprHeaders, normalizeQuery } from '@preprio/toolkit/astro';
+import { PREPR_ENV } from 'astro:env/server';
 
 // The home page has no slug in the URL; in Prepr its slug is '/'.
 const slug = Astro.params.slug ?? '/';
 // Prepr uses these headers (visitor ID, segments, A/B variant) to pick the right variant.
-const data = await prepr(GetPageBySlugDocument, { slug }, getPreprHeaders(Astro.request.headers));
+const fetched = await prepr(GetPageBySlugDocument, { slug }, getPreprHeaders(Astro.request.headers));
+
+// Live preview: inside the Prepr editor, apply the editor's unsaved changes to the result.
+// Uses the same preview flag as the middleware; outside preview the data is returned untouched.
+const data = normalizeQuery(GetPageBySlugDocument, fetched, {
+  enabled: PREPR_ENV === 'preview',
+  locals: Astro.locals,
+});
 
 if (!data.Page) return Astro.rewrite('/404');
 const page = data.Page;
