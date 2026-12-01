@@ -18,8 +18,8 @@ importers:
         specifier: ^3.2.0
         version: 3.2.0(graphql@17.1.0)
       '@preprio/toolkit':
-        specifier: 0.4.0
-        version: 0.4.0
+        specifier: 1.0.0
+        version: 1.0.0(graphql@17.1.0)
       '@tailwindcss/vite':
         specifier: ^4.3.5
         version: 4.3.5(vite@8.3.8(@types/node@26.6.6)(jiti@2.7.0)(yaml@2.9.1))
@@ -988,16 +988,19 @@ packages:
   '@oxc-project/types@0.159.0':
     resolution: {integrity: sha512-QWjWhxheluOJ82kDHNyps00UvRpQCtI34B5A/SzpgQycUD/79FuvT4I0aQIfE/bdPwKmX4QPftnywFBH6FxJhQ==}
 
-  '@preprio/toolkit@0.4.0':
-    resolution: {integrity: sha512-9f1XcbiFe85lw59sd104zlUnDgB/srjOVjAWoVLK0MaeRMEMgQ+pJc2emkbx3G/scJuEfqqXdeuV+bSAubuTIA==}
+  '@preprio/toolkit@1.0.0':
+    resolution: {integrity: sha512-2uOcoplKL2lsYSJu5VzkDcwFQOu2BzDfolANAq8GEwJfVVoINo8bpWQhmas5Pdp2fjmzVjySdCVfMW4+RmnkOw==}
     engines: {node: '>=18.17'}
     peerDependencies:
+      graphql: '>=16'
       next: '>=13'
       react: '>=17'
       react-dom: '>=17'
       svelte: '>=5'
       vue: '>=3.3'
     peerDependenciesMeta:
+      graphql:
+        optional: true
       next:
         optional: true
       react:
@@ -4138,10 +4141,12 @@ snapshots:
 
   '@oxc-project/types@0.159.0': {}
 
-  '@preprio/toolkit@0.4.0':
+  '@preprio/toolkit@1.0.0(graphql@17.1.0)':
     dependencies:
       '@vercel/stega': 1.1.0
       preact: 10.29.8
+    optionalDependencies:
+      graphql: 17.1.0
     transitivePeerDependencies:
       - preact-render-to-string
 
