@@ -15,7 +15,7 @@
     "codegen": "graphql-codegen --config codegen.ts"
   },
   "dependencies": {
-    "@astrojs/node": "^11.1.14",
+    "@astrojs/node": "^11.1.15",
     "@graphql-typed-document-node/core": "^3.2.0",
     "@preprio/toolkit": "1.0.0",
     "@tailwindcss/vite": "^4.3.5",
