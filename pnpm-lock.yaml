@@ -43,8 +43,8 @@ importers:
         specifier: ^8.0.0
         version: 8.0.0(@types/node@26.6.6)(crossws@0.3.5)(graphql@17.1.0)(typescript@6.0.3)
       '@graphql-codegen/client-preset':
-        specifier: ^7.0.0
-        version: 7.0.0(graphql@17.1.0)
+        specifier: ^7.0.1
+        version: 7.0.1(graphql@17.1.0)
       '@graphql-codegen/introspection':
         specifier: ^7.0.0
         version: 7.0.0(graphql@17.1.0)
@@ -432,8 +432,8 @@ packages:
       '@parcel/watcher':
         optional: true
 
-  '@graphql-codegen/client-preset@7.0.0':
-    resolution: {integrity: sha512-RQ5aWq/Bi8bLdrYA1zS/WXD33LC04ykamWzws2b7U36jzuKjFH9wFAP9yIhgNnq/zVQq+9Iy314Pw/BZaKiAsQ==}
+  '@graphql-codegen/client-preset@7.0.1':
+    resolution: {integrity: sha512-1LmlpSc0fvLKh+eXVkR5BF2JsWLxciFAbXCqo8Ne2G6xAm/dPTIig31Y2EhcCo3dq8oC79e95676k14m8DmEdA==}
     engines: {node: '>=22.18.0'}
     peerDependencies:
       graphql: ^16.0.0 || ^17.0.0
@@ -3516,7 +3516,7 @@ snapshots:
       '@babel/generator': 7.29.15
       '@babel/template': 7.29.7
       '@babel/types': 7.29.15
-      '@graphql-codegen/client-preset': 7.0.0(graphql@17.1.0)
+      '@graphql-codegen/client-preset': 7.0.1(graphql@17.1.0)
       '@graphql-codegen/core': 7.0.0(graphql@17.1.0)
       '@graphql-codegen/plugin-helpers': 8.0.0(graphql@17.1.0)
       '@graphql-tools/apollo-engine-loader': 9.0.10(graphql@17.1.0)
@@ -3559,7 +3559,7 @@ snapshots:
       - typescript
       - utf-8-validate
 
-  '@graphql-codegen/client-preset@7.0.0(graphql@17.1.0)':
+  '@graphql-codegen/client-preset@7.0.1(graphql@17.1.0)':
     dependencies:
       '@babel/helper-plugin-utils': 7.29.7
       '@babel/template': 7.29.7
