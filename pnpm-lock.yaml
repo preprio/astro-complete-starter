@@ -18,8 +18,8 @@ importers:
         specifier: ^3.2.0
         version: 3.2.0(graphql@17.1.0)
       '@preprio/toolkit':
-        specifier: 1.0.3
-        version: 1.0.3(graphql@17.1.0)
+        specifier: 1.0.4
+        version: 1.0.4(graphql@17.1.0)
       '@tailwindcss/vite':
         specifier: ^4.3.5
         version: 4.3.5(vite@8.4.4(@types/node@26.6.6)(jiti@2.7.0)(yaml@2.9.1))
@@ -1004,8 +1004,8 @@ packages:
   '@oxc-project/types@0.163.0':
     resolution: {integrity: sha512-qhrnX/CaAe5hmDfzReWpZifJ7hJ7hfR4ChsDF355GjyoQAJjB2wXy5aFvJqpNCu1sEevUO45REl7JgtF1X+y8w==}
 
-  '@preprio/toolkit@1.0.3':
-    resolution: {integrity: sha512-NeRknv2A9ulBW3xOR5actD2+X5n3eLkNh/4dnaSzZMHnxOGwdVCR9bI7bF2AycHfuuxUsIGYWQ95SgY/7QhzBw==}
+  '@preprio/toolkit@1.0.4':
+    resolution: {integrity: sha512-lzr31jsmA5e+thggwtIeRD7duU7C10T8Y8uYTsLMOlpTLPcTJG9Q0wFoJTsWLXaMfp6rkFOfbQBqYdPypZcGkA==}
     engines: {node: '>=18.17'}
     peerDependencies:
       graphql: '>=16'
@@ -4123,7 +4123,7 @@ snapshots:
 
   '@oxc-project/types@0.163.0': {}
 
-  '@preprio/toolkit@1.0.3(graphql@17.1.0)':
+  '@preprio/toolkit@1.0.4(graphql@17.1.0)':
     dependencies:
       '@vercel/stega': 1.1.0
       preact: 10.29.8
