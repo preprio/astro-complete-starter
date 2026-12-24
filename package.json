@@ -19,7 +19,7 @@
     "@graphql-typed-document-node/core": "^3.3.0",
     "@preprio/toolkit": "1.0.4",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "^7.5.2",
+    "astro": "^7.5.3",
     "graphql": "^17.1.0",
     "sharp": "^0.35.6",
     "tailwindcss": "^4.3.5"
