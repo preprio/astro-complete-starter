@@ -12,8 +12,8 @@ importers:
   .:
     dependencies:
       '@astrojs/node':
-        specifier: ^11.2.2
-        version: 11.2.2(astro@7.5.2(@types/node@26.6.6)(jiti@2.7.0)(yaml@2.9.1))
+        specifier: ^11.2.3
+        version: 11.2.3(astro@7.5.2(@types/node@26.6.6)(jiti@2.7.0)(yaml@2.9.1))
       '@graphql-typed-document-node/core':
         specifier: ^3.3.0
         version: 3.3.0(graphql@17.1.0)
@@ -164,8 +164,8 @@ packages:
   '@astrojs/markdown-satteri@0.5.0':
     resolution: {integrity: sha512-8uLrQ2oQABeQRyX12y3nGNhcsKb8VTw6y82v3WA4M/AD6yRYrs1eDako7DpTKS0V1Vi4MfC4SwTxQEhBsOCmbQ==}
 
-  '@astrojs/node@11.2.2':
-    resolution: {integrity: sha512-I0TwOak+a/jlnAWllTWwW8iUNICO7g2Or4QfvL60hqilP6WlTTN/YcGUGc0ZAcCezXhPTQUoihcd/1+GUbk5RA==}
+  '@astrojs/node@11.2.3':
+    resolution: {integrity: sha512-zM+E4UcwLsfYVpeS8CndFSnUrFnklZzqwG+iUgD7Ewqy51Ebw+jWhpAOvyU4EXpu4J8z6o9UCkN0ur4F1opQEQ==}
     peerDependencies:
       astro: ^7.5.0
 
@@ -3171,7 +3171,7 @@ snapshots:
       github-slugger: 2.0.0
       satteri: 0.11.7
 
-  '@astrojs/node@11.2.2(astro@7.5.2(@types/node@26.6.6)(jiti@2.7.0)(yaml@2.9.1))':
+  '@astrojs/node@11.2.3(astro@7.5.2(@types/node@26.6.6)(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
       '@astrojs/internal-helpers': 0.14.1
       astro: 7.5.2(@types/node@26.6.6)(jiti@2.7.0)(yaml@2.9.1)
